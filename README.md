@@ -1,52 +1,59 @@
 ```
-Senior Software Engineer · 7+ years · Based in EU
+Forward Deployed AI Engineer · Claude Certified Architect – Professional · Remote (CET)
 ```
 
-I build things that trade, scan, and think on their own.
+I turn how a team actually works into Claude-based software it uses, and prove it with evals and cost numbers.
 
-My focus is **SaaS product development with AI capabilities**: LLM integrations,  
-autonomous agents, and tooling that actually ships to production.
-
-Before that I spent years in **blockchain**: Solidity, escrow architectures,  
-DeFi tooling, fiat onramps, proxy wallets. The overlap between AI and Web3  
-is where it gets interesting.
+8+ years shipping production software, the last two building LLM systems with client and product teams:
+**agents, MCP servers, RAG, guardrails**. Open to remote B2B contracts.
 
 ---
 
-#### What I believe in
+#### Shipped: live in production, built solo
 
-🤖 **AI should build, not just chat.** Agents that write code, run tests, and deploy.  
-⛓️ **Blockchain needs better UX.** Gasless flows, no MetaMask popups, just works.  
-🔒 **Security is not a feature.** It's a constraint on everything else.  
-⚡ **Ship fast, refactor later.** But actually refactor later.
+| Project | What it does | Proof |
+|---------|-------------|-------|
+| **[twitchclanhub.com](https://twitchclanhub.com)** | Twitch bot and dashboard used by 9 streamer channels: song requests, an AI chat companion, channel-point rewards. [Desktop app](https://github.com/alohamonius/twitchclanhub-desktop) | 1,740 tests · blue/green deploys · 30/30 red-team attacks refused |
+| **[quackscan.xyz](https://quackscan.xyz)** | Security scanner for AI-built apps: detectors mapped to the OWASP LLM Top 10. [Vuln lab](https://github.com/alohamonius/quackscan-vuln-lab) | 6 models × 12 attacks, 2,880 attempts |
+| **[ipforge.xyz](https://ipforge.xyz)** | Link and SVG analytics with an MCP and OAuth API for AI agents | paying customers |
+| **[docpipe](https://github.com/alohamonius/docpipe)** | Grounded RAG chat on AWS Bedrock with Guardrails, infrastructure in Pulumi | recall@5 from 0.79 to 0.95 · $0.95/month |
+| **[how2doo-ai/agents](https://github.com/how2doo-ai/agents)** | Claude Code plugins: design, SEO, translation, name checking | installable plugin marketplace |
+
+> Previously AI Engineer at [ActLabs](https://actlabs.io), building AI trading products.
+> Earlier experiments: [hawdoo](https://github.com/alohamonius/hawdoo) (agent teams on the Claude CLI) and [aster-vibe-trader](https://github.com/alohamonius/aster-vibe-trader).
+
+---
+
+#### Certified
+
+![Claude Certified Architect – Professional](https://img.shields.io/badge/Claude_Certified_Architect-Professional-D97757?style=flat&logo=claude&logoColor=white)
+![Claude Certified Developer – Foundations](https://img.shields.io/badge/Claude_Certified_Developer-Foundations-D97757?style=flat&logo=claude&logoColor=white)
+![Claude Certified Architect – Foundations](https://img.shields.io/badge/Claude_Certified_Architect-Foundations-D97757?style=flat&logo=claude&logoColor=white)
 
 ---
 
 #### Tech I work with
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000?style=flat&logo=modelcontextprotocol&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat&logo=nextdotjs&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
 
 ---
 
-#### Pinned repos
+#### What I believe in
 
-| Project | What it does | Stack |
-|---------|-------------|-------|
-| **[hawdoo](https://github.com/alohamonius/hawdoo)** | No-code AI agent orchestration. Describe what to build, AI assembles team and executes via Claude CLI | TS, Next.js 15, Supabase, 112 tests |
-| **[aster-vibe-trader](https://github.com/alohamonius/aster-vibe-trader)** | Autonomous AI trading on Aster DEX. Multi-agent configs + execution | TS, AI Agents, WebSockets |
-| **[AWS_Portfolio1](https://github.com/alohamonius/AWS_Portfolio1)** | Full-stack infra on AWS | K8s, Terraform, Node.js, React |
-| **[security-journey](https://github.com/alohamonius/security-journey)** | Security research & CTF practice | OWASP, BurpSuite, Wireshark |
-| **[codebucket](https://github.com/alohamonius/codebucket)** | Web3 integration patterns, unit tested | JS, Web3.js, Ethers.js |
-
-> Also built [Figment.trade](https://figment.trade), [Gladiaster.com](https://gladiaster.com), [ActFlow.ai](https://www.actflow.ai) at [ActLabs](https://actlabs.io) and [QuackScan](https://quackscan.xyz), an AI-powered pentesting tool.
+🧭 **Every business has its own flow.** There is no silver bullet; the value is in the last mile.  
+🤖 **Agents should ship, not just chat.** With evals, budgets and a human gate.  
+📏 **Measure before you claim.** A number without a source is a rumour.  
+🔒 **Security is a constraint, not a feature.** Least privilege, scoped tokens, red-team your own work.
 
 ---
 
@@ -62,5 +69,4 @@ is where it gets interesting.
 <p>
 <a href="https://linkedin.com/in/oleksii-bichuk-a2698613b"><img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="24" /></a>
 <a href="https://calendly.com/bichuk-oleksii/let-s-connect"><img src="https://img.shields.io/badge/Book%20a%20Call-%2300A3E0?style=for-the-badge&logo=calendly&logoColor=white" height="24" /></a>
-<a href="https://quackscan.xyz"><img src="https://img.shields.io/badge/QuackScan-000?style=for-the-badge&logoColor=white" height="24" /></a>
 </p>
